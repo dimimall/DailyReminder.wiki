@@ -1,5 +1,0 @@
-![](https://www.google.com/url?q=http://itsoulos.com/reminder/screen1.jpg&sa=D&source=hangouts&ust=1559939333659000&usg=AFQjCNHpzwoxhGHwTdxWtNTKqoOm0QGEAg)
-![](https://www.google.com/url?q=http://itsoulos.com/reminder/screen2.jpg&sa=D&source=hangouts&ust=1559939333659000&usg=AFQjCNE3QVolDG3OEHSITmmbKRFCHQ_sQA)
-![](https://www.google.com/url?q=http://itsoulos.com/reminder/screen3.jpg&sa=D&source=hangouts&ust=1559939333658000&usg=AFQjCNHHzpfO0ozZEXguoT9aq1U_TB6A3g)
-![](https://www.google.com/url?q=http://itsoulos.com/reminder/screen4.jpg&sa=D&source=hangouts&ust=1559939333658000&usg=AFQjCNEZ4nlRHZPB1Y_tcwX0kNjzhNvvZA)
-![](https://www.google.com/url?q=http://itsoulos.com/reminder/screen5.jpg&sa=D&source=hangouts&ust=1559939333658000&usg=AFQjCNGDtHdfM_398pTuZTokj4bnKkhtFw)
